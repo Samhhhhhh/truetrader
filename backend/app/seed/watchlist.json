@@ -1,0 +1,81 @@
+{
+  "name": "Core Watchlist",
+  "description": "Seeded Indian and US stocks, ETFs, and indices for manual research. Refresh symbols to fetch market data.",
+  "symbols": [
+    {
+      "symbol": "RELIANCE",
+      "market": "IN",
+      "asset_type": "stock",
+      "provider_symbol": "RELIANCE.NS",
+      "name": "Reliance Industries",
+      "currency": "INR"
+    },
+    {
+      "symbol": "TCS",
+      "market": "IN",
+      "asset_type": "stock",
+      "provider_symbol": "TCS.NS",
+      "name": "Tata Consultancy Services",
+      "currency": "INR"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "market": "IN",
+      "asset_type": "stock",
+      "provider_symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank",
+      "currency": "INR"
+    },
+    {
+      "symbol": "NIFTYBEES",
+      "market": "IN",
+      "asset_type": "etf",
+      "provider_symbol": "NIFTYBEES.NS",
+      "name": "Nippon India ETF Nifty BeES",
+      "currency": "INR"
+    },
+    {
+      "symbol": "^NSEI",
+      "market": "IN",
+      "asset_type": "index",
+      "provider_symbol": "^NSEI",
+      "name": "NIFTY 50",
+      "currency": "INR"
+    },
+    {
+      "symbol": "AAPL",
+      "market": "US",
+      "asset_type": "stock",
+      "name": "Apple",
+      "currency": "USD"
+    },
+    {
+      "symbol": "MSFT",
+      "market": "US",
+      "asset_type": "stock",
+      "name": "Microsoft",
+      "currency": "USD"
+    },
+    {
+      "symbol": "SPY",
+      "market": "US",
+      "asset_type": "etf",
+      "name": "SPDR S&P 500 ETF Trust",
+      "currency": "USD"
+    },
+    {
+      "symbol": "QQQ",
+      "market": "US",
+      "asset_type": "etf",
+      "name": "Invesco QQQ Trust",
+      "currency": "USD"
+    },
+    {
+      "symbol": "^GSPC",
+      "market": "US",
+      "asset_type": "index",
+      "name": "S&P 500",
+      "currency": "USD"
+    }
+  ]
+}
